@@ -5,7 +5,13 @@ description = "Retail Analytics Platform: Governed Medallion Warehouse, KPI Laye
 readme = "README.md"
 authors = [{ name = "ferozeren", email = "ferozeren@proton.me" }]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi>=0.165.1",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.9",
+]
 
 [project.scripts]
 retail-analytics-platform = "retail_analytics_platform:main"
